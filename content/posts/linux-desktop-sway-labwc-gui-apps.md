@@ -224,11 +224,18 @@ I prefer [foot](https://codeberg.org/dnkl/foot) and
 [alacritty](https://alacritty.org/),
 both are simple and fast terminal emulators.
 
-## GTK Theme
+## GTK 4 Theme
 
 ```
 (user)$ gsettings set org.gnome.desktop.interface color-scheme prefer-dark
 (user)$ gsettings set org.gnome.desktop.interface color-scheme default
+```
+
+## GTK 3 Theme
+
+```
+(user)$ gsettings set org.gnome.desktop.interface gtk-theme Adwaita-dark
+(user)$ gsettings set org.gnome.desktop.interface gtk-theme Adwaita
 ```
 
 Ref: [GTK#Basic theme configuration](https://wiki.archlinux.org/title/GTK#Basic_theme_configuration)

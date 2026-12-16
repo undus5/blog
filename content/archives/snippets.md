@@ -5,6 +5,12 @@ weight      = 9900
 hidden      = true
 +++
 
+yt-dlp examples
+
+```
+(user)$ yt-dlp --write-subs --write-auto-subs --convert-subs srt --embed-subs --remux-video mkv "URL"
+```
+
 SVG to PNG
 
 Fedora package: `librsvg2-tools`

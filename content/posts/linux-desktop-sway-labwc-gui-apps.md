@@ -8,7 +8,13 @@ showTOC     = true
 weight      = 1000
 +++
 
-You only need a window manager to do your work.
+You don't really need a versatile desktop suite, just a window manager can get
+your job done, less components, less bugs, more efficient.
+
+If you prefer keyboard navigation, then use Sway,
+if you prefer using mouse to point and click, then then Labwc.
+
+This guide is distro independent, tested on Arch and Fedora ...
 
 <!--more-->
 
@@ -19,16 +25,6 @@ You only need a window manager to do your work.
 3. [Linux Post Installation](/posts/linux-post-installtion/)
 4. Linux Desktop: Sway, Labwc, GUI Apps
 5. [Linux Live ISO Packaging](/posts/linux-live-iso-packaging/)
-
-## Intro
-
-You don't really need a versatile desktop suite, just a window manager can get
-your job done, less components, less bugs, more efficient.
-
-If you prefer keyboard navigation, then use Sway,
-if you prefer using mouse to point and click, then then Labwc.
-
-This guide is distro independent, tested on Arch and Fedora.
 
 ## Regular User
 

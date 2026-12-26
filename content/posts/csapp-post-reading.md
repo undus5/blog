@@ -10,10 +10,6 @@ draft       = false
 hidden      = false
 +++
 
-Computer system is no longer mystery to me.
-
-<!--more-->
-
 Computer Systems: A Programmer's Perspective, aka CSAPP, you will always see its
 name when you search for book recommendations about programming or computer
 science, so I bought it, years ago, before I learning about SICP, and things
@@ -21,7 +17,9 @@ weren't going well, barely finished the first two chapters. During the reading,
 there was always such a voice in my head, like "Why am I reading these? They
 seem interesting, but hard and time-consuming, I think I'm not gonna have chance
 to use these knowledge, maybe invest the time on learning other cool stuff?",
-then finally I lost patience, couldn't read anymore.
+then finally I lost patience, couldn't read anymore ...
+
+<!--more-->
 
 Here's a little self-justification, there's another factor causing this
 result, which is English is a second language for me, and I was not that skilled

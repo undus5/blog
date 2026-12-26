@@ -1,3 +1,3 @@
 +++
-pageSize = 7
+pageSize = 5
 +++

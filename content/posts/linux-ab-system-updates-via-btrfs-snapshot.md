@@ -10,6 +10,8 @@ weight      = 1000
 
 Inspired from Android A/B system updates mechanism.
 
+This guide is distro independent, could work on any distros ...
+
 <!--more-->
 
 ## Series Index
@@ -19,10 +21,6 @@ Inspired from Android A/B system updates mechanism.
 3. [Linux Post Installation](/posts/linux-post-installtion/)
 4. [Linux Desktop: Sway, Labwc, GUI Apps](/posts/linux-desktop-sway-labwc-gui-apps/)
 5. [Linux Live ISO Packaging](/posts/linux-live-iso-packaging/)
-
-## Intro
-
-This guide is distro independent, could work on any distros.
 
 ## Background
 

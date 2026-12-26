@@ -8,7 +8,7 @@ showSummary = true
 #hidden      = true
 +++
 
-Data is priceless, pay more attention.
+Data is priceless, pay more attention ...
 
 <!--more-->
 

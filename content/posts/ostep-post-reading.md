@@ -10,10 +10,6 @@ draft       = false
 hidden      = false
 +++
 
-Operating system is no longer black box to me.
-
-<!--more-->
-
 Operating Systems: Three Easy Pieces, or
 [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/),
 in fact I've heard about it before
@@ -22,7 +18,9 @@ since I was tinkering with Linux and wanted to dig deeper. The book
 suggests readers to read CSAPP first at the very beginning in the introduction
 chapter, I just ignored and kept reading, then I realized I could barely follow,
 hehe ... So don't be arrogant, take some advices, and be patient,
-Rome wasn't built in one day.
+Rome wasn't built in one day ...
+
+<!--more-->
 
 OSTEP is like an extended version of the last part of CSAPP, but from a
 different perspective, I would call it a system designer's perspective.

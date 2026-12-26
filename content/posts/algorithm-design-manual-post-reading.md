@@ -10,13 +10,11 @@ draft       = false
 hidden      = false
 +++
 
-Algorithms are tricky.
-
-<!--more-->
-
 I think I picked the wrong book, The Algorithm Design Manual is not beginner
 friendly, and it tends to be on an algorithm designer perspective, which is
-not what I want, it's too much for me.
+not what I want, it's too much for me ...
+
+<!--more-->
 
 I finished the first eight chapters with some struggling, which cover topics
 about basic data structures and algorithms of sorting, hashing and graphs, but

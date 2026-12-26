@@ -9,23 +9,19 @@ showTOC     = true
 weight      = 1000
 +++
 
-Use low level tools directly, get rid of complex middlewares.
-
-<!--more-->
-
-## Background
-
 Libvirt is overkill for personal use, you could just run `qemu-system-x86_64`
 command with proper options to start a virtual machine.
 However, using low level tools directly is not always easy, the official
 [documentation](https://www.qemu.org/documentation/) of QEMU is not beginner
-friendly, but thanks to those AI chat bots, with their help, I can finally
+friendly, but thanks to those AI tools, with their help, I can finally
 get started. Although, they would made things up sometimes when you trying to
 dig deeper, they still made things more easier.
 
 This guide also works for other versions of Windows and Linux systems,
 since Windows 11 is the most requirements needed OS, it can cover all the
-situations.
+situations ...
+
+<!--more-->
 
 ## Repository
 

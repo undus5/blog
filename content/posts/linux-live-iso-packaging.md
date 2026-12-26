@@ -10,7 +10,9 @@ draft       = false
 hidden      = false
 +++
 
-The last piece of puzzle.
+After [Linux Bootstrap Installation](/posts/linux-bootstrap-installation/),
+we can package our own live ISO from that root filesystem, using `dracut`,
+`squashfs-tools`, `limine` and `xorriso` ...
 
 <!--more-->
 
@@ -21,12 +23,6 @@ The last piece of puzzle.
 3. [Linux Post Installation](/posts/linux-post-installtion/)
 4. [Linux Desktop: Sway, Labwc, GUI Apps](/posts/linux-desktop-sway-labwc-gui-apps/)
 5. Linux Live ISO Packaging
-
-## Intro
-
-After [Linux Bootstrap Installation](/posts/linux-bootstrap-installation/),
-we can package our own live ISO from that root filesystem, using `dracut`,
-`squashfs-tools`, `limine` and `xorriso`.
 
 ## Structure
 

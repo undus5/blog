@@ -9,7 +9,15 @@ showSummary = true
 weight      = 1000
 +++
 
-Distro is trival, just learn the basics and build your own.
+Want to stop distro hopping? Sure, just go read through the
+[ArchWiki](https://wiki.archlinux.org/title/Main_page). Don't get me wrong,
+I'm not selling Arch Linux to you, just the wiki. The reason you always be 
+distracted by shining fancy components from some new releases
+or emerging distros, is that you don't have a big picture about linux and
+its ecosystem, and you haven't figure out what you really need.
+This is the most thing I learned after reading through the wiki.
+When I finished reading, I learned what choices are there, and found my needs,
+then built my own configurations ...
 
 <!--more-->
 
@@ -20,18 +28,6 @@ Distro is trival, just learn the basics and build your own.
 3. [Linux Post Installation](/posts/linux-post-installtion/)
 4. [Linux Desktop: Sway, Labwc, GUI Apps](/posts/linux-desktop-sway-labwc-gui-apps/)
 5. [Linux Live ISO Packaging](/posts/linux-live-iso-packaging/)
-
-## Intro
-
-Want to stop distro hopping? Sure, just go read through the
-[ArchWiki](https://wiki.archlinux.org/title/Main_page). Don't get me wrong,
-I'm not selling Arch Linux to you, just the wiki. The reason you always be 
-distracted by shining fancy components from some new releases
-or emerging distros, is that you don't have a big picture about linux and
-its ecosystem, and you haven't figure out what you really need.
-This is the most thing I learned after reading through the wiki.
-When I finished reading, I learned what choices are there, and found my needs,
-then built my own configurations.
 
 In fact, you can install nearly all the linux distros manually in a similar way,
 aka "the arch way", since the installers they offered are doing the same job

@@ -11,6 +11,8 @@ weight      = 1000
 
 Essential configurations before desktop components getting involved.
 
+This guide is distro independent, tested on Arch and Fedora ...
+
 <!--more-->
 
 ## Series Index
@@ -20,10 +22,6 @@ Essential configurations before desktop components getting involved.
 3. Linux Post Installation
 4. [Linux Desktop: Sway, Labwc, GUI Apps](/posts/linux-desktop-sway-labwc-gui-apps/)
 5. [Linux Live ISO Packaging](/posts/linux-live-iso-packaging/)
-
-## Intro
-
-This guide is distro independent, tested on Arch and Fedora.
 
 ## Default Editor
 

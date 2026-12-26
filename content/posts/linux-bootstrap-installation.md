@@ -68,9 +68,9 @@ Using [Parted](https://wiki.archlinux.org/title/Parted) to do the job:
 ```
 (root)# parted /dev/nvme0n1
 (parted) mklabel gpt
-(parted) mkpart EFIPART fat32 1MiB 1025MiB
+(parted) mkpart efi fat32 1MiB 1025MiB
 (parted) set 1 esp on
-(parted) mkpart ROOTPART btrfs 1025MiB 100%
+(parted) mkpart root btrfs 1025MiB 100%
 (parted) type 2 4f68bce3-e8cd-4db1-96e7-fbcaf984b709
 (parted) quit
 ```
@@ -103,12 +103,12 @@ save it carefully, may be use a password manager to store it,
 After partitioning, you can locate partitions via their labels:
 
 ```
-(root)# cryptsetup luksFormat /dev/disk/by-partlabel/ROOTPART
-(root)# cryptsetup open /dev/disk/by-partlabel/ROOTPART root
+(root)# cryptsetup luksFormat /dev/disk/by-partlabel/root
+(root)# cryptsetup open /dev/disk/by-partlabel/root root
 (root)# ls /dev/mapper/root
 ```
 
-Now the `ROOTPART` is encrypted, and must be decrypted via `cryptsetup open`
+Now the `root` partition is encrypted, and must be decrypted via `cryptsetup open`
 command to let it work, `/dev/mapper/root` is the decrypted root partition,
 we will create filesystem on top of it.
 
@@ -133,8 +133,8 @@ of the root partition, just like normal folders do.
 
 (root)# mount -o subvol=@ /dev/mapper/root /mnt
 (root)# mount --mkdir -o subvol=@home /dev/mapper/root /mnt/home
-(root)# mkfs.fat -F32 /dev/disk/by-partlabel/EFIPART
-(root)# mount --mkdir /dev/disk/by-partlabel/EFIPART /mnt/efi
+(root)# mkfs.fat -F32 /dev/disk/by-partlabel/efi
+(root)# mount --mkdir /dev/disk/by-partlabel/efi /mnt/efi
 ```
 
 Another great BTRFS feature is it's easy to create snapshots by its
@@ -194,11 +194,12 @@ before entering chroot system, since we need to get partition UUIDs from
 live system. First we write partition UUIDs
 to temporary text files using `blkid` command for later use, because typing UUID
 manually is annoying and error prone, note the UUID for the root partition must
-be the decrypted one, which is `/dev/mapper/root`, not the `ROOTPART`.
+be the decrypted one, which is `/dev/mapper/root`, not the
+`/dev/disk/by-partlabel/root`.
 
 ```
 (root)# blkid -s UUID -o value /dev/mapper/root > /tmp/rootuuid.txt
-(root)# blkid -s UUID -o value /dev/disk/by-partlabel/EFIPART > /tmp/efiuuid.txt
+(root)# blkid -s UUID -o value /dev/disk/by-partlabel/efi > /tmp/efiuuid.txt
 ```
 
 Then we edit `/mnt/etc/fstab`. If you use `nano` text editor, you can press
@@ -380,7 +381,7 @@ Arch-specific, since I always try to avoid using tools limited to specific distr
 to encrypted partition.
 
 ```
-cryptsetup luksAddKey /dev/disk/by-partlabel/ROOTPART /etc/cryptsetup-keys.d/root.key
+cryptsetup luksAddKey /dev/disk/by-partlabel/root /etc/cryptsetup-keys.d/root.key
 ```
 
 Create `/etc/dracut.conf.d/dracut.conf`.

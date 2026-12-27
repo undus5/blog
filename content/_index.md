@@ -1,3 +1,3 @@
 +++
-pageSize = 5
+pagerSize = 5
 +++
